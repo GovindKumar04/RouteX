@@ -9,3 +9,4 @@ connectDb()
 .catch((e) => {
     console.log(`Error Occured in index.js = ${e}`)
 })
+
